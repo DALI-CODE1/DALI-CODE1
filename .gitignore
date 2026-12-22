@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local test output (python city.py --demo)
+preview.svg
+
+# Secrets: never commit tokens
+.env
+.env.*
+
+# Editor and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# header.svg, stats.svg and city.svg are NOT ignored:
+# the workflow commits them so your README can show them.

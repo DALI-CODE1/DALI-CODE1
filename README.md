@@ -18,7 +18,7 @@ I have frontend internship experience (React, TypeScript) and projects in Angula
 
 ![3D night city of my GitHub contributions](./city.svg)
 
-
+The contribution graph and stats below are generated from this repository owner's GitHub profile and refreshed daily.
 
 
 

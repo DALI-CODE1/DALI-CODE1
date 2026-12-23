@@ -46,7 +46,7 @@ def profile(user, me):
             langs[name] = (size + e["size"], color)
     return {
         "name": me["name"] or user,
-        "bio": (me["bio"] or "2nd-year IT student").strip(),
+        "bio": (me["bio"] or "IT student and software builder").strip(),
         "location": me["location"] or "Tunisia",
         "repos": me["repositories"]["totalCount"],
         "stars": sum(r["stargazerCount"] for r in repos),
@@ -79,14 +79,58 @@ def card(h, inner):
 def header(p):
     rng = random.Random(3)
     stars = "".join(
-        f'<circle class="star" cx="{rng.uniform(20, 980):.0f}" cy="{rng.uniform(15, 205):.0f}" r="{rng.uniform(.6, 1.6):.1f}" '
-        f'fill="#99f6e4" style="animation-delay:-{rng.uniform(0, 4):.1f}s"/>' for _ in range(45))
-    size = min(44, int(1500 / max(len(p["name"]), 1)))  # long names shrink to fit
-    return card(220, f'''{stars}
-<text class="in" x="500" y="82" text-anchor="middle" fill="#f0fdfa" font-size="{size}" font-weight="700">{escape(p["name"])}</text>
-<text class="in" style="animation-delay:.2s" x="500" y="122" text-anchor="middle" fill="#5eead4" font-size="20">{escape(clip(p["bio"], 80))}</text>
-<rect class="grow" style="animation-delay:.4s" x="350" y="142" width="300" height="2" fill="#2dd4bf"/>
-<text class="in" style="animation-delay:.6s" x="500" y="178" text-anchor="middle" fill="#94a3b8" font-size="15">{escape(clip(p["location"], 70))}</text>''')
+        f'<circle cx="{rng.uniform(40, 960):.0f}" cy="{rng.uniform(25, 195):.0f}" r="{rng.uniform(.35, .85):.1f}" '
+        f'fill="#99f6e4" opacity="{rng.uniform(.18, .55):.2f}"/>' for _ in range(38))
+    name = p["name"]
+    size = min(42, int(1180 / max(len(name), 1)))
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<style>
+.name-reveal{{animation:name-reveal 1.1s cubic-bezier(.2,.8,.2,1) both}}
+.underline{{transform-box:fill-box;transform-origin:center;animation:underline-draw .65s ease-out .75s both}}
+@keyframes name-reveal{{from{{opacity:0;clip-path:inset(0 100% 0 0);transform:translateX(-12px)}}to{{opacity:1;clip-path:inset(0);transform:translateX(0)}}}}
+@keyframes underline-draw{{from{{transform:scaleX(0)}}to{{transform:scaleX(1)}}}}
+@media (prefers-reduced-motion:reduce){{.name-reveal,.underline{{animation:none}}}}
+</style>
+<defs>
+<linearGradient id="headerBg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#071a22"/>
+<stop offset=".65" stop-color="#0b2a33"/>
+<stop offset="1" stop-color="#123a3d"/>
+</linearGradient>
+<linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#f0fdfa"/>
+<stop offset=".55" stop-color="#c8fff4"/>
+<stop offset="1" stop-color="#5eead4"/>
+</linearGradient>
+<radialGradient id="ambient" cx=".82" cy=".45" r=".5">
+<stop offset="0" stop-color="#2dd4bf" stop-opacity=".16"/>
+<stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+</radialGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+<path d="M28 0H0V28" fill="none" stroke="#99f6e4" stroke-opacity=".035"/>
+</pattern>
+<filter id="shadow" x="-15%" y="-40%" width="130%" height="180%">
+<feGaussianBlur in="SourceAlpha" stdDeviation="3" result="blur"/>
+<feOffset dy="3" result="offset"/>
+<feMerge><feMergeNode in="offset"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+</defs>
+<rect x="1" y="1" width="998" height="218" rx="18" fill="url(#headerBg)" stroke="#2dd4bf" stroke-opacity=".45"/>
+<rect x="2" y="2" width="996" height="216" rx="17" fill="url(#grid)"/>
+<rect x="2" y="2" width="996" height="216" rx="17" fill="url(#ambient)"/>
+{stars}
+<path d="M58 66V154" fill="none" stroke="#2dd4bf" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+<path d="M942 66V154" fill="none" stroke="#2dd4bf" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+<circle cx="58" cy="66" r="3" fill="#99f6e4"/>
+<circle cx="58" cy="154" r="3" fill="#99f6e4"/>
+<circle cx="942" cy="66" r="3" fill="#99f6e4"/>
+<circle cx="942" cy="154" r="3" fill="#99f6e4"/>
+<g class="name-reveal" filter="url(#shadow)">
+<text x="500" y="118" text-anchor="middle" fill="url(#name)" font-size="{size}" font-weight="800" letter-spacing=".2">{escape(name)}</text>
+</g>
+<rect class="underline" x="400" y="143" width="200" height="2" rx="1" fill="#2dd4bf" opacity=".75"/>
+</svg>
+'''
 
 
 def stats(total, p):
@@ -236,7 +280,7 @@ if __name__ == "__main__":
     user = os.environ.get("GH_USER", "dali-code1")
     if "--demo" in sys.argv:  # sample numbers, only for trying it on your computer
         total, weeks = demo()
-        p = {"name": "Muhammad Ali Maraghni Daoudi", "bio": "2nd-Year IT Student | Seeking Software & IT Internship",
+        p = {"name": "Muhammad Ali Maraghni Daoudi", "bio": "IT Student & Software Builder",
              "location": "El Haouaria, Nabeul, Tunisia", "repos": 14, "stars": 6, "followers": 11,
              "langs": [("TypeScript", 60, "#3178c6"), ("HTML", 18, "#e34c26"), ("CSS", 12, "#663399"), ("PLpgSQL", 10, "#336790")],
              "recent": [("WeFlix", "2026-12-21"), ("StageLink", "2026-12-14"), ("api-gateway-kong-keycloak", "2026-09-20")]}

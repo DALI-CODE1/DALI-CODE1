@@ -6,21 +6,15 @@
   <a href="mailto:m.ali.maraghni@gmail.com"><img src="https://img.shields.io/badge/Email-0f766e?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-## About
+## About Me
 
-2nd-year IT student at **ISET Kelibia**, looking for a **software / IT internship**. Open to on-site roles and available immediately.
-I have frontend internship experience (React, TypeScript) and projects in Angular, Node.js, Supabase, API gateways and Docker.
+IT student focused on turning ideas into practical digital solutions. I enjoy learning new technologies, solving real problems, and collaborating on projects that make a meaningful impact.
 
-
-
+I am growing my experience through personal projects and hands-on work, with a strong interest in building accessible, reliable, and user-friendly products.
 
 ## The city never sleeps
 
 ![3D night city of my GitHub contributions](./city.svg)
-
-The contribution graph and stats below are generated from this repository owner's GitHub profile and refreshed daily.
-
-
 
 ## GitHub at a glance
 
@@ -52,7 +46,6 @@ The contribution graph and stats below are generated from this repository owner'
 
 <p align="center"><b>Databases</b><br><br>
   <img src="https://skillicons.dev/icons?i=mysql,mongodb,supabase,postgres&theme=dark" alt="mysql, mongodb, supabase, postgres" height="48"><br>
-  <img src="https://img.shields.io/badge/Oracle-0b2a33?style=flat-square" alt="Oracle">
 </p>
 
 <p align="center"><b>DevOps & Workflow</b><br><br>
@@ -65,14 +58,13 @@ The contribution graph and stats below are generated from this repository owner'
 <p align="center"><b>AI & Tools</b><br><br>
   <img src="https://img.shields.io/badge/GitHub%20Copilot-0b2a33?style=flat-square&logo=githubcopilot&logoColor=5eead4" alt="GitHub Copilot">
   <img src="https://img.shields.io/badge/Google%20Antigravity-0b2a33?style=flat-square&logo=google&logoColor=5eead4" alt="Google Antigravity">
-  <img src="https://img.shields.io/badge/LLM%20API%20integration%20(prototype)-0b2a33?style=flat-square" alt="LLM API integration (prototype)">
+  <img src="https://img.shields.io/badge/LLM%20API%20integration%20-0b2a33?style=flat-square" alt="LLM API integration">
 </p>
 
 ## Featured projects
 
-| Project | What it does | Stack |
-|---|---|---|
-| [**StageLink**](https://github.com/DALI-CODE1/StageLink) · [live](https://stage-link-nu.vercel.app) | Internship and PFE finder with student, company and admin roles | Angular 20, TypeScript, Supabase |
-| [**API Gateway**](https://github.com/DALI-CODE1/api-gateway-kong-keycloak) | Microservices with centralized routing and authentication | Kong, Keycloak, Docker |
-| [**WeFlix**](https://github.com/DALI-CODE1/WeFlix) *(in development)* | Group movie picks from moods and vetoes | LLM, TMDB API |
-| [**DALPRESSO**](https://dalpresso.page.gd) | Live coffee e-commerce store | WooCommerce, CSS |
+| Project                                                                                             | What it does                                                    | Stack                            |
+| --------------------------------------------------------------------------------------------------- | --------------------------------------------------------------- | -------------------------------- |
+| [**StageLink**](https://github.com/DALI-CODE1/StageLink) | Internship and PFE finder with student, company and admin roles | Angular 20, TypeScript, Supabase |
+| [**API Gateway**](https://github.com/DALI-CODE1/api-gateway-kong-keycloak)                          | Microservices with centralized routing and authentication       | Kong, Keycloak, Docker           |
+| [**WeFlix**](https://github.com/DALI-CODE1/WeFlix)                              | Group movie picks from moods and vetoes                         | LLM, TMDB API                    |

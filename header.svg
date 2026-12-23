@@ -1,16 +1,47 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" font-family="Segoe UI, Helvetica, Arial, sans-serif">
 <style>
-.in{animation:in .8s ease-out backwards}
-.grow{animation:grow 1.2s ease-out backwards;transform-box:fill-box;transform-origin:left}
-.star{animation:twinkle 4s ease-in-out infinite}
-@keyframes in{from{opacity:0;transform:translateY(12px)}}
-@keyframes grow{from{transform:scaleX(0)}}
-@keyframes twinkle{50%{opacity:.1}}
+.name-reveal{animation:name-reveal 1.1s cubic-bezier(.2,.8,.2,1) both}
+.underline{transform-box:fill-box;transform-origin:center;animation:underline-draw .65s ease-out .75s both}
+@keyframes name-reveal{from{opacity:0;clip-path:inset(0 100% 0 0);transform:translateX(-12px)}to{opacity:1;clip-path:inset(0);transform:translateX(0)}}
+@keyframes underline-draw{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.name-reveal,.underline{animation:none}}
 </style>
-<rect x="1" y="1" width="998" height="218" rx="18" fill="#071c24" stroke="#2dd4bf" stroke-opacity=".4"/>
-<circle class="star" cx="248" cy="118" r="1.0" fill="#99f6e4" style="animation-delay:-2.4s"/><circle class="star" cx="621" cy="27" r="0.6" fill="#99f6e4" style="animation-delay:-3.3s"/><circle class="star" cx="269" cy="60" r="1.6" fill="#99f6e4" style="animation-delay:-1.9s"/><circle class="star" cx="823" cy="106" r="1.2" fill="#99f6e4" style="animation-delay:-0.6s"/><circle class="star" cx="629" cy="180" r="1.1" fill="#99f6e4" style="animation-delay:-3.0s"/><circle class="star" cx="665" cy="27" r="1.4" fill="#99f6e4" style="animation-delay:-2.4s"/><circle class="star" cx="309" cy="21" r="1.5" fill="#99f6e4" style="animation-delay:-1.9s"/><circle class="star" cx="710" cy="182" r="1.3" fill="#99f6e4" style="animation-delay:-3.7s"/><circle class="star" cx="399" cy="167" r="1.0" fill="#99f6e4" style="animation-delay:-3.7s"/><circle class="star" cx="864" cy="34" r="0.7" fill="#99f6e4" style="animation-delay:-0.9s"/><circle class="star" cx="947" cy="98" r="1.2" fill="#99f6e4" style="animation-delay:-1.2s"/><circle class="star" cx="507" cy="88" r="1.0" fill="#99f6e4" style="animation-delay:-2.3s"/><circle class="star" cx="581" cy="187" r="1.3" fill="#99f6e4" style="animation-delay:-3.7s"/><circle class="star" cx="842" cy="203" r="1.3" fill="#99f6e4" style="animation-delay:-0.7s"/><circle class="star" cx="846" cy="198" r="1.5" fill="#99f6e4" style="animation-delay:-2.3s"/><circle class="star" cx="705" cy="55" r="1.4" fill="#99f6e4" style="animation-delay:-2.3s"/><circle class="star" cx="294" cy="27" r="1.5" fill="#99f6e4" style="animation-delay:-4.0s"/><circle class="star" cx="105" cy="167" r="1.0" fill="#99f6e4" style="animation-delay:-0.6s"/><circle class="star" cx="302" cy="161" r="1.5" fill="#99f6e4" style="animation-delay:-0.2s"/><circle class="star" cx="610" cy="24" r="1.3" fill="#99f6e4" style="animation-delay:-1.3s"/><circle class="star" cx="866" cy="201" r="1.1" fill="#99f6e4" style="animation-delay:-4.0s"/><circle class="star" cx="317" cy="30" r="1.2" fill="#99f6e4" style="animation-delay:-0.1s"/><circle class="star" cx="209" cy="93" r="1.2" fill="#99f6e4" style="animation-delay:-0.6s"/><circle class="star" cx="61" cy="180" r="0.9" fill="#99f6e4" style="animation-delay:-3.8s"/><circle class="star" cx="881" cy="87" r="1.1" fill="#99f6e4" style="animation-delay:-2.1s"/><circle class="star" cx="638" cy="128" r="1.2" fill="#99f6e4" style="animation-delay:-2.5s"/><circle class="star" cx="923" cy="111" r="1.0" fill="#99f6e4" style="animation-delay:-2.9s"/><circle class="star" cx="248" cy="72" r="1.6" fill="#99f6e4" style="animation-delay:-2.1s"/><circle class="star" cx="546" cy="17" r="1.0" fill="#99f6e4" style="animation-delay:-2.3s"/><circle class="star" cx="39" cy="132" r="1.2" fill="#99f6e4" style="animation-delay:-0.2s"/><circle class="star" cx="622" cy="104" r="1.3" fill="#99f6e4" style="animation-delay:-1.4s"/><circle class="star" cx="699" cy="155" r="0.6" fill="#99f6e4" style="animation-delay:-0.2s"/><circle class="star" cx="669" cy="198" r="0.9" fill="#99f6e4" style="animation-delay:-1.8s"/><circle class="star" cx="589" cy="76" r="1.0" fill="#99f6e4" style="animation-delay:-1.3s"/><circle class="star" cx="374" cy="128" r="0.9" fill="#99f6e4" style="animation-delay:-1.5s"/><circle class="star" cx="761" cy="20" r="1.2" fill="#99f6e4" style="animation-delay:-2.9s"/><circle class="star" cx="318" cy="57" r="1.4" fill="#99f6e4" style="animation-delay:-1.0s"/><circle class="star" cx="200" cy="98" r="1.3" fill="#99f6e4" style="animation-delay:-0.4s"/><circle class="star" cx="329" cy="78" r="1.4" fill="#99f6e4" style="animation-delay:-1.8s"/><circle class="star" cx="841" cy="47" r="0.9" fill="#99f6e4" style="animation-delay:-2.6s"/><circle class="star" cx="870" cy="101" r="0.8" fill="#99f6e4" style="animation-delay:-0.5s"/><circle class="star" cx="528" cy="51" r="1.4" fill="#99f6e4" style="animation-delay:-3.4s"/><circle class="star" cx="196" cy="68" r="1.4" fill="#99f6e4" style="animation-delay:-2.6s"/><circle class="star" cx="794" cy="81" r="0.7" fill="#99f6e4" style="animation-delay:-1.2s"/><circle class="star" cx="782" cy="67" r="0.9" fill="#99f6e4" style="animation-delay:-1.7s"/>
-<text class="in" x="500" y="82" text-anchor="middle" fill="#f0fdfa" font-size="44" font-weight="700">Muhammad Ali Maraghni Daoudi</text>
-<text class="in" style="animation-delay:.2s" x="500" y="122" text-anchor="middle" fill="#5eead4" font-size="20">IT student 🧑‍💻</text>
-<rect class="grow" style="animation-delay:.4s" x="350" y="142" width="300" height="2" fill="#2dd4bf"/>
-<text class="in" style="animation-delay:.6s" x="500" y="178" text-anchor="middle" fill="#94a3b8" font-size="15">Tunisia</text>
+<defs>
+<linearGradient id="headerBg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#071a22"/>
+<stop offset=".65" stop-color="#0b2a33"/>
+<stop offset="1" stop-color="#123a3d"/>
+</linearGradient>
+<linearGradient id="name" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0" stop-color="#f0fdfa"/>
+<stop offset=".55" stop-color="#c8fff4"/>
+<stop offset="1" stop-color="#5eead4"/>
+</linearGradient>
+<radialGradient id="ambient" cx=".82" cy=".45" r=".5">
+<stop offset="0" stop-color="#2dd4bf" stop-opacity=".16"/>
+<stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+</radialGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+<path d="M28 0H0V28" fill="none" stroke="#99f6e4" stroke-opacity=".035"/>
+</pattern>
+<filter id="shadow" x="-15%" y="-40%" width="130%" height="180%">
+<feGaussianBlur in="SourceAlpha" stdDeviation="3" result="blur"/>
+<feOffset dy="3" result="offset"/>
+<feMerge><feMergeNode in="offset"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+</defs>
+<rect x="1" y="1" width="998" height="218" rx="18" fill="url(#headerBg)" stroke="#2dd4bf" stroke-opacity=".45"/>
+<rect x="2" y="2" width="996" height="216" rx="17" fill="url(#grid)"/>
+<rect x="2" y="2" width="996" height="216" rx="17" fill="url(#ambient)"/>
+<circle cx="259" cy="118" r="0.5" fill="#99f6e4" opacity="0.40"/><circle cx="616" cy="36" r="0.4" fill="#99f6e4" opacity="0.49"/><circle cx="279" cy="65" r="0.8" fill="#99f6e4" opacity="0.35"/><circle cx="810" cy="106" r="0.7" fill="#99f6e4" opacity="0.24"/><circle cx="624" cy="173" r="0.6" fill="#99f6e4" opacity="0.45"/><circle cx="658" cy="36" r="0.7" fill="#99f6e4" opacity="0.40"/><circle cx="317" cy="30" r="0.8" fill="#99f6e4" opacity="0.35"/><circle cx="701" cy="174" r="0.7" fill="#99f6e4" opacity="0.52"/><circle cx="403" cy="161" r="0.6" fill="#99f6e4" opacity="0.53"/><circle cx="849" cy="42" r="0.4" fill="#99f6e4" opacity="0.26"/><circle cx="928" cy="99" r="0.7" fill="#99f6e4" opacity="0.29"/><circle cx="507" cy="91" r="0.5" fill="#99f6e4" opacity="0.40"/><circle cx="578" cy="179" r="0.7" fill="#99f6e4" opacity="0.52"/><circle cx="828" cy="193" r="0.7" fill="#99f6e4" opacity="0.24"/><circle cx="832" cy="189" r="0.8" fill="#99f6e4" opacity="0.39"/><circle cx="697" cy="61" r="0.8" fill="#99f6e4" opacity="0.39"/><circle cx="302" cy="36" r="0.8" fill="#99f6e4" opacity="0.55"/><circle cx="121" cy="161" r="0.6" fill="#99f6e4" opacity="0.24"/><circle cx="310" cy="156" r="0.8" fill="#99f6e4" opacity="0.20"/><circle cx="605" cy="33" r="0.7" fill="#99f6e4" opacity="0.30"/><circle cx="850" cy="192" r="0.6" fill="#99f6e4" opacity="0.55"/><circle cx="325" cy="38" r="0.6" fill="#99f6e4" opacity="0.19"/><circle cx="222" cy="94" r="0.7" fill="#99f6e4" opacity="0.24"/><circle cx="79" cy="173" r="0.5" fill="#99f6e4" opacity="0.53"/><circle cx="865" cy="89" r="0.6" fill="#99f6e4" opacity="0.37"/><circle cx="632" cy="126" r="0.6" fill="#99f6e4" opacity="0.41"/><circle cx="905" cy="111" r="0.6" fill="#99f6e4" opacity="0.45"/><circle cx="259" cy="76" r="0.8" fill="#99f6e4" opacity="0.37"/><circle cx="545" cy="27" r="0.6" fill="#99f6e4" opacity="0.39"/><circle cx="58" cy="130" r="0.7" fill="#99f6e4" opacity="0.20"/><circle cx="617" cy="104" r="0.7" fill="#99f6e4" opacity="0.31"/><circle cx="690" cy="150" r="0.4" fill="#99f6e4" opacity="0.20"/><circle cx="662" cy="189" r="0.5" fill="#99f6e4" opacity="0.35"/><circle cx="585" cy="79" r="0.5" fill="#99f6e4" opacity="0.30"/><circle cx="380" cy="126" r="0.5" fill="#99f6e4" opacity="0.32"/><circle cx="750" cy="30" r="0.6" fill="#99f6e4" opacity="0.45"/><circle cx="325" cy="63" r="0.8" fill="#99f6e4" opacity="0.27"/><circle cx="212" cy="99" r="0.7" fill="#99f6e4" opacity="0.22"/>
+<path d="M58 66V154" fill="none" stroke="#2dd4bf" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+<path d="M942 66V154" fill="none" stroke="#2dd4bf" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+<circle cx="58" cy="66" r="3" fill="#99f6e4"/>
+<circle cx="58" cy="154" r="3" fill="#99f6e4"/>
+<circle cx="942" cy="66" r="3" fill="#99f6e4"/>
+<circle cx="942" cy="154" r="3" fill="#99f6e4"/>
+<g class="name-reveal" filter="url(#shadow)">
+<text x="500" y="118" text-anchor="middle" fill="url(#name)" font-size="42" font-weight="800" letter-spacing=".2">Muhammad Ali Maraghni Daoudi</text>
+</g>
+<rect class="underline" x="400" y="143" width="200" height="2" rx="1" fill="#2dd4bf" opacity=".75"/>
 </svg>

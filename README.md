@@ -59,7 +59,7 @@ I am growing my experience through personal projects and hands-on work, with a s
 <p align="center"><b>AI & Tools</b><br><br>
   <img src="https://img.shields.io/badge/GitHub%20Copilot-0b2a33?style=flat-square&logo=githubcopilot&logoColor=5eead4" alt="GitHub Copilot">
   <img src="https://img.shields.io/badge/Google%20Antigravity-0b2a33?style=flat-square&logo=google&logoColor=5eead4" alt="Google Antigravity">
-  <img src="https://img.shields.io/badge/LLM%20API%20integration%20(prototype)-0b2a33?style=flat-square" alt="LLM API integration (prototype)">
+  <img src="https://img.shields.io/badge/LLM%20API%20integration%20-0b2a33?style=flat-square" alt="LLM API integration">
 </p>
 
 ## Featured projects
@@ -68,4 +68,4 @@ I am growing my experience through personal projects and hands-on work, with a s
 | --------------------------------------------------------------------------------------------------- | --------------------------------------------------------------- | -------------------------------- |
 | [**StageLink**](https://github.com/DALI-CODE1/StageLink) | Internship and PFE finder with student, company and admin roles | Angular 20, TypeScript, Supabase |
 | [**API Gateway**](https://github.com/DALI-CODE1/api-gateway-kong-keycloak)                          | Microservices with centralized routing and authentication       | Kong, Keycloak, Docker           |
-| [**WeFlix**](https://github.com/DALI-CODE1/WeFlix) _(in development)_                               | Group movie picks from moods and vetoes                         | LLM, TMDB API                    |
+| [**WeFlix**](https://github.com/DALI-CODE1/WeFlix)                              | Group movie picks from moods and vetoes                         | LLM, TMDB API                    |

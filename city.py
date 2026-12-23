@@ -85,8 +85,11 @@ def header(p):
     size = min(42, int(1180 / max(len(name), 1)))
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" font-family="Segoe UI, Helvetica, Arial, sans-serif">
 <style>
-.in{{animation:in .9s cubic-bezier(.2,.8,.2,1) backwards}}
-@keyframes in{{from{{opacity:0;transform:translateY(10px)}}to{{opacity:1;transform:translateY(0)}}}}
+.name-reveal{{animation:name-reveal 1.1s cubic-bezier(.2,.8,.2,1) both}}
+.underline{{transform-box:fill-box;transform-origin:center;animation:underline-draw .65s ease-out .75s both}}
+@keyframes name-reveal{{from{{opacity:0;clip-path:inset(0 100% 0 0);transform:translateX(-12px)}}to{{opacity:1;clip-path:inset(0);transform:translateX(0)}}}}
+@keyframes underline-draw{{from{{transform:scaleX(0)}}to{{transform:scaleX(1)}}}}
+@media (prefers-reduced-motion:reduce){{.name-reveal,.underline{{animation:none}}}}
 </style>
 <defs>
 <linearGradient id="headerBg" x1="0" y1="0" x2="1" y2="1">
@@ -122,10 +125,10 @@ def header(p):
 <circle cx="58" cy="154" r="3" fill="#99f6e4"/>
 <circle cx="942" cy="66" r="3" fill="#99f6e4"/>
 <circle cx="942" cy="154" r="3" fill="#99f6e4"/>
-<g class="in" filter="url(#shadow)">
+<g class="name-reveal" filter="url(#shadow)">
 <text x="500" y="118" text-anchor="middle" fill="url(#name)" font-size="{size}" font-weight="800" letter-spacing=".2">{escape(name)}</text>
 </g>
-<rect x="400" y="143" width="200" height="2" rx="1" fill="#2dd4bf" opacity=".75"/>
+<rect class="underline" x="400" y="143" width="200" height="2" rx="1" fill="#2dd4bf" opacity=".75"/>
 </svg>
 '''
 

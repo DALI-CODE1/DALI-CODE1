@@ -46,7 +46,6 @@ I am growing my experience through personal projects and hands-on work, with a s
 
 <p align="center"><b>Databases</b><br><br>
   <img src="https://skillicons.dev/icons?i=mysql,mongodb,supabase,postgres&theme=dark" alt="mysql, mongodb, supabase, postgres" height="48"><br>
-  <img src="https://img.shields.io/badge/Oracle-0b2a33?style=flat-square" alt="Oracle">
 </p>
 
 <p align="center"><b>DevOps & Workflow</b><br><br>
